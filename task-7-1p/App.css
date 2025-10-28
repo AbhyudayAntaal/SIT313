@@ -54,7 +54,6 @@
 .btn-post:hover { background: #f3f4f6; }
 .btn-login:hover { background: #3b82f6; color: white; border-color: #3b82f6; }
 
-/* === AUTH PAGES - CENTERED CARD === */
 .auth-page {
   min-height: 100vh;
   display: flex;
