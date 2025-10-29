@@ -64,8 +64,10 @@ const Signup = () => {
           </button>
         </form>
       </div>
+      <section id="community" style={{ padding: "50px 60px", textAlign: "center" }}></section>
     </section>
   );
+  
 };
 
 export default Signup;
