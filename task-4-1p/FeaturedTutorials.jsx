@@ -28,6 +28,7 @@ const FeaturedTutorials = () => {
 
   return (
     <section style={{ padding: "50px 60px", textAlign: "center" }}>
+      <section id="tutorials" style={{ padding: "50px 60px", textAlign: "center" }}></section>
       <h2
         style={{
           fontSize: "2rem",
